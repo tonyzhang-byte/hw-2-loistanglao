@@ -12,5 +12,3 @@ dependencies:
   - h5py=3.12
   - json5=0.9
   - pip
-  - pip:
-      - -e .
