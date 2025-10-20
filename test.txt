@@ -1,0 +1,5 @@
+I think the main thing I would change is to have clear commit messages. 
+For example, you wrote "commit changes" in 358288259fe813a674d173ade894e834b2920ecf, and I don't know what does it mean.
+Like, what have you changed? I would kindly suggest you to have a much more clear commit message.
+So, maybe for the one I gave as an example, you could write "I changed some lines of codes in the ‎LOSC_Event_tutorial.ipynb‎ file; 
+I also added new contents to the ai.documentation.txt file."
